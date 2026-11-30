@@ -5,7 +5,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "Judge, I'm skipping the gym today \u2014 I sneezed while tying my shoes and threw my back out, so today's workout is lying here, professionally.";
+  "Judge, I'm skipping the gym today \u2014 I sneezed tying my shoes and threw my back out; today's workout is lying here professionally horizontal.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE + "\n", "utf8");
